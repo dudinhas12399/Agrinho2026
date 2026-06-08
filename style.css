@@ -1,0 +1,18 @@
+/* Estilo padrão (Modo Claro) */
+body {
+    background-color: #ffffff;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s, color 0.3s; /* Deixa a mudança suave */
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Estilo que o JavaScript vai aplicar (Modo Escuro) */
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
